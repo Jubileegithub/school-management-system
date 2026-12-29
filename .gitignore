@@ -1,0 +1,14 @@
+# Backup files
+*.bak
+*.sql.bak
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local config
+.env
+config.local.php
